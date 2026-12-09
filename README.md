@@ -148,6 +148,7 @@ A curated list of awesome niche job boards.
 ## Remote
 
 * [hiring.lat](https://hiring.lat/jobs) - 100% Remote jobs for LATAM professionals.
+* [Desde Acá](https://desdeaca.com/) - Free remote and hybrid jobs for 18 Latin American countries, collected directly from companies' career pages (no agencies). Also in Portuguese for Brazil.
 * [100% Work From Anywhere jobs](https://www.realworkfromanywhere.com/) - Fully remote jobs to live and work from anywhere
 * [We Work Remotely](https://weworkremotely.com/)
 * [DailyRemote](https://dailyremote.com/)
