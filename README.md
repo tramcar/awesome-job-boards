@@ -77,6 +77,7 @@ A curated list of awesome niche job boards.
 ## Gaming
 
 * [Work With Indies](https://www.workwithindies.com) - A single place find all the cool jobs in indie games
+* [ArtBlast](https://artblast.co/) - Daily email of 10 to 60+ curated jobs for game, animation and VFX artists. Company names and apply links are for members.
 
 ## Open Source
 
