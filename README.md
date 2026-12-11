@@ -89,6 +89,7 @@ A curated list of awesome niche job boards.
 * [findwork.dev](https://findwork.dev/)
 * [Levels.fyi](https://www.levels.fyi/jobs)
 * [GrepJob.com](https://grepjob.com/) - Software Engineering jobs scraped from established company career pages
+* [DevBlast](https://devblast.co/) - Daily email of curated developer jobs from company career pages, including game programming. Company names and apply links are for members.
 
 ### Clojure
 
