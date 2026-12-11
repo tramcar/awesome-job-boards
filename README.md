@@ -72,6 +72,7 @@ A curated list of awesome niche job boards.
 
 ## Finance
 
+* [BellAveGo](https://www.bellavego.com) - Finance and law jobs and 2027–2028 internships the day they post, read from employers' own career sites
 * [OpenQuant](https://openquant.co) - Find the best jobs in Quantitative Finance
 
 ## Gaming
