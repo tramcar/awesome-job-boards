@@ -89,6 +89,7 @@ A curated list of awesome niche job boards.
 * [findwork.dev](https://findwork.dev/)
 * [Levels.fyi](https://www.levels.fyi/jobs)
 * [GrepJob.com](https://grepjob.com/) - Software Engineering jobs scraped from established company career pages
+* [Skynett Jobs](https://jobs.skynettstudio.com/) - Software, AI and data jobs from 190+ product companies' own career pages, filterable by role, country, Indian city and experience, refreshed every 6 hours
 
 ### Clojure
 
