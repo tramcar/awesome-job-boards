@@ -69,6 +69,7 @@ A curated list of awesome niche job boards.
 ## DevOps
 
 * [Kube Careers](https://kube.careers) — Hand-picked Kubernetes jobs, clear salary ranges and apply directly to companies
+* [CloudJob](https://cloudjob.one) - 350+ Cloud, DevOps, SRE, Kubernetes, and Platform Engineering roles synced daily from 42+ infrastructure ATS portals with normalized salaries
 
 ## Finance
 
