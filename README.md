@@ -53,6 +53,7 @@ A curated list of awesome niche job boards.
 * [GMI Jobs](https://gmijobs.com) - Crypto-native job board for Web3 professionals — curated roles from 200+ blockchain companies with AI-powered job enrichment.
 * [PredictionJobs](https://predictionjobs.co/) - Job board for the prediction market industry, roles from Polymarket, Kalshi, quant trading firms and more.
 * [ChainJobs](https://chainjobs.io/) - Crypto, web3 and blockchain jobs aggregated daily from companies' official careers pages, with every listing linking to the employer's own application page
+* [Web3Job](https://web3job.one) - Direct Web3, Solidity, Rust, DeFi, and Custody jobs indexed daily from 38+ official protocol & exchange ATS boards, linking straight to employers
 
 ## Design
 
