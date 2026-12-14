@@ -73,6 +73,7 @@ A curated list of awesome niche job boards.
 ## Finance
 
 * [OpenQuant](https://openquant.co) - Find the best jobs in Quantitative Finance
+* [FinTechJob](https://fintechjob.one) - 580+ FinTech, Payments, Quant Trading, Banking Infra & Crypto roles indexed daily from 49+ verified company ATS boards
 
 ## Gaming
 
