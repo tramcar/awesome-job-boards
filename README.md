@@ -73,6 +73,7 @@ A curated list of awesome niche job boards.
 ## Finance
 
 * [OpenQuant](https://openquant.co) - Find the best jobs in Quantitative Finance
+* [Remote Banking Jobs](https://remotebankingjobs.com/) - Remote banking, compliance, AML/KYC, risk, lending and fintech jobs
 
 ## Gaming
 
