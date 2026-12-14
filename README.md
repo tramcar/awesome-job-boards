@@ -73,6 +73,7 @@ A curated list of awesome niche job boards.
 ## Finance
 
 * [OpenQuant](https://openquant.co) - Find the best jobs in Quantitative Finance
+* [Remote Tax Jobs](https://remotetaxjobs.com/) - Remote tax preparer, enrolled agent, tax accountant and corporate tax jobs
 
 ## Gaming
 
