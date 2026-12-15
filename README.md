@@ -73,6 +73,7 @@ A curated list of awesome niche job boards.
 ## Finance
 
 * [OpenQuant](https://openquant.co) - Find the best jobs in Quantitative Finance
+* [BellAveGo](https://www.bellavego.com) - Finance and law jobs and internships (investment banking, sales and trading, private equity, hedge funds, real estate finance, law firms) read daily from employers' own career sites and tagged by class year and experience
 
 ## Gaming
 
