@@ -34,7 +34,7 @@ A curated list of awesome niche job boards.
 
 * [DataJobs.com](https://datajobs.com/)
 * [Deep Learning Jobs](https://www.deeplearningjobs.com/) - Jobs in Deep Learning
-* [Wait, What Do You Do?](https://waitwhatdoyoudo.com/) - Jobs in data science, analytics, and engineering where you know what you'll really be doing
+* [Wait, What Do You Do?](https://waitwhatdoyoudo.com/) - US data and AI jobs read from employers' own career pages, each with the day it was first seen and whether it was reposted. Free.
 * [Data Science Jobs Canada](https://www.datasciencejobscanada.com/) - Jobs in Data Science, Data Engineering, Data Analysis, AI, and Machine Learning
 * [DataScienceJobs](https://datasciencejobs.com/) - Discover the latest and greatest data science jobs
 * [AiJobsTracker](https://aijobs.18offers.com/) - Live aggregator of 400+ AI-first companies's job boards, updated daily
