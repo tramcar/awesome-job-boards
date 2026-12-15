@@ -157,6 +157,7 @@ A curated list of awesome niche job boards.
 * [Devremote](https://devremote.io/) - Remote developer jobs at remote first companies
 * [RemoteFR](https://remotefr.com/) - Full Remote jobs for French people 
 * [4DayJob](https://www.4dayjob.com/) - 4-day work week and remote job board with 1,000+ listings across 10 categories
+* [Actually Remote](https://actuallyremote.work/) - Remote jobs open to applicants in any country, with the eligibility each employer published
 
 ## Quantum Computing
 
