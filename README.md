@@ -73,6 +73,7 @@ A curated list of awesome niche job boards.
 ## Finance
 
 * [OpenQuant](https://openquant.co) - Find the best jobs in Quantitative Finance
+* [EligiblJobs](https://eligibljobs.com/niches/fraud-aml-trust-safety/) - Fraud, AML, KYC and trust & safety jobs, with the countries each remote role accepts
 
 ## Gaming
 
