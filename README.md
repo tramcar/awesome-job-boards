@@ -217,3 +217,4 @@ A curated list of awesome niche job boards.
 * [WorkInGreen.jobs](https://workingreen.jobs/) - Greentech related jobs
 * [ClimateTechList](https://www.climatetechlist.com/) - Comprehensive aggregator of 30,000+ job openings from 1,000 climate tech/clean energy companies' job boards, updated daily
 * [FoundRole](https://www.foundrole.com/) – AI-powered job search platform and job application tracker for knowledge workers.
+* [NursingJobs.Now](https://nursingjobs.now/?utm_source=github&utm_medium=referral&utm_campaign=tramcar-awesome-job-boards) - US nursing job board tracking live hospital RN, LPN/LVN, NP, CRNA, CNA, and travel nurse openings with posted hourly wages, weekly travel stipends, and sign-on bonuses across all 50 states.
