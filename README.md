@@ -7,6 +7,7 @@ A curated list of awesome niche job boards.
 - [Artificial Intelligence (AI)](#artificial-intelligence-ai)
 - [Big Data](#big-data)
 - [Blockchain](#blockchain)
+- [Cybersecurity](#cybersecurity)
 - [Design](#design)
 - [DevOps](#devops)
 - [Finance](#finance)
@@ -53,6 +54,10 @@ A curated list of awesome niche job boards.
 * [GMI Jobs](https://gmijobs.com) - Crypto-native job board for Web3 professionals — curated roles from 200+ blockchain companies with AI-powered job enrichment.
 * [PredictionJobs](https://predictionjobs.co/) - Job board for the prediction market industry, roles from Polymarket, Kalshi, quant trading firms and more.
 * [ChainJobs](https://chainjobs.io/) - Crypto, web3 and blockchain jobs aggregated daily from companies' official careers pages, with every listing linking to the employer's own application page
+
+## Cybersecurity
+
+* [Secruit](https://secruit.co) - Cybersecurity job board pulling open roles daily from company career pages, filterable by role category and country. No login required.
 
 ## Design
 
