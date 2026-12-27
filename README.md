@@ -157,6 +157,7 @@ A curated list of awesome niche job boards.
 * [Devremote](https://devremote.io/) - Remote developer jobs at remote first companies
 * [RemoteFR](https://remotefr.com/) - Full Remote jobs for French people 
 * [4DayJob](https://www.4dayjob.com/) - 4-day work week and remote job board with 1,000+ listings across 10 categories
+* [SalesJobs.Now](https://salesjobs.now/remote-sales-jobs) - Remote US and European B2B sales jobs (AE, SDR/BDR, Sales Engineer) pulled directly from employer career systems with posted OTE ranges.
 
 ## Quantum Computing
 
