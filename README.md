@@ -185,6 +185,7 @@ A curated list of awesome niche job boards.
 * [EmbeddedJobs](https://embedded.jobs) - A niche job board exclusively for Embedded Systems engineers and developers.
 * [foo🦍](https://foorilla.com) - The go-to, no-nonsense, fast and lean career platform for all things coding, data and tech
 * [LeadJobs.dev](https://leadjobs.dev) - Software Engineering Leadership Jobs Board (only EM/Staff+ positions, VP, Director, CTO)
+* [Vamo](https://vamotalent.com/jobs) - Software engineering jobs read daily from companies' own job boards, closest to a repo you paste first
 
 ### Canada
 
