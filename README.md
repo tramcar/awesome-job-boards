@@ -217,3 +217,4 @@ A curated list of awesome niche job boards.
 * [WorkInGreen.jobs](https://workingreen.jobs/) - Greentech related jobs
 * [ClimateTechList](https://www.climatetechlist.com/) - Comprehensive aggregator of 30,000+ job openings from 1,000 climate tech/clean energy companies' job boards, updated daily
 * [FoundRole](https://www.foundrole.com/) – AI-powered job search platform and job application tracker for knowledge workers.
+* [H1BVisaJobs](https://h1bvisajobs.com/?utm_source=awesome-job-boards&utm_medium=directory&utm_campaign=listings) - Job board for H1B sponsoring employers and jobs, built on US Labor Department filings.
