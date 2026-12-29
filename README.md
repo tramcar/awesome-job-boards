@@ -159,7 +159,6 @@ A curated list of awesome niche job boards.
 * [4DayJob](https://www.4dayjob.com/) - 4-day work week and remote job board with 1,000+ listings across 10 categories
 * [Remotely Scaled](https://remotelyscaled.com/) - Free remote jobs read daily from companies' own careers sites; direct employers only, no staffing agencies.
 
-
 ## Quantum Computing
 
 * [qubitsok.com](https://qubitsok.com/) - A job board specialized in Quantum Computing with personalized job alerts
